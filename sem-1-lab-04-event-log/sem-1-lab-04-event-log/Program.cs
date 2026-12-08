@@ -141,7 +141,7 @@ namespace sem_1_lab_04_event_log
                         CriticalMessage = entries[i].Message;
                     }
                     Critical = true;
-                    
+
                 }
                 if (entries[i].Level == "Error")
                 {
@@ -157,8 +157,8 @@ namespace sem_1_lab_04_event_log
                 return "Есть ошибки: требуется проверка";
             }
 
-               return "Сервер работает штатно";
-            
+            return "Сервер работает штатно";
+
         }
     }
 }
