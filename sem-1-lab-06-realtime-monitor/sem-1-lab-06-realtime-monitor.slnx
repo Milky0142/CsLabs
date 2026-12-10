@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="ExampleTests.cs" />
+  </Folder>
+  <Project Path="sem-1-lab-06-realtime-monitor/sem-1-lab-06-realtime-monitor.csproj" />
+</Solution>
